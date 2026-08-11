@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Screenshot Text Editor</title>
+<meta name="description" content="Screenshot Text Editor collects no data. All processing happens locally in your browser.">
+<style>
+  :root{
+    --bg:#f4f6fb; --card:#ffffff; --ink:#0f172a; --muted:#5b6472; --line:#e6eaf0;
+    --accent:#2563eb; --accent-weak:#eff4ff; --amber:#f59e0b;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b1220; --card:#111a2e; --ink:#e8edf6; --muted:#9aa7bd; --line:#22304b;
+      --accent:#3b82f6; --accent-weak:#16223c; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:40px 20px;
+  }
+  .wrap{max-width:760px; margin:0 auto}
+  header{display:flex; align-items:center; gap:14px; margin-bottom:8px}
+  .logo{
+    width:52px; height:52px; border-radius:14px; background:var(--accent); flex:none;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:26px; letter-spacing:-1px; color:#fff;
+    box-shadow:0 8px 22px rgba(37,99,235,.35);
+  }
+  .logo .car{color:var(--amber); margin-left:1px}
+  .head-txt h1{margin:0; font-size:22px; letter-spacing:-.3px}
+  .head-txt .sub{color:var(--muted); font-size:14px}
+  .lede{
+    margin:22px 0 10px; padding:16px 18px; border-radius:14px;
+    background:var(--accent-weak); border:1px solid var(--line);
+    font-size:17px; font-weight:600;
+  }
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:8px 26px 24px; margin-top:18px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04);
+  }
+  h2{font-size:16px; letter-spacing:.02em; text-transform:uppercase; color:var(--accent); margin:26px 0 8px}
+  p{margin:10px 0}
+  ul{margin:10px 0; padding-left:20px}
+  li{margin:6px 0}
+  strong{color:var(--ink)}
+  code{
+    background:var(--accent-weak); border:1px solid var(--line); border-radius:6px;
+    padding:1px 6px; font-size:.9em; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  footer{color:var(--muted); font-size:13px; text-align:center; margin-top:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" aria-hidden="true">T<span class="car">|</span></div>
+    <div class="head-txt">
+      <h1>Privacy Policy</h1>
+      <div class="sub">Screenshot Text Editor · last updated 2026-08-11</div>
+    </div>
+  </header>
+
+  <p class="lede">Screenshot Text Editor collects no data. None of it ever leaves your browser.</p>
+
+  <div class="card">
+    <h2>What the extension does</h2>
+    <p>Screenshot Text Editor lets you edit the text baked into a screenshot or image: it detects
+      the text (OCR), lets you erase or replace it, and export the result. All of this — including
+      the OCR — runs <strong>locally inside your browser</strong>. There is no backend, no server,
+      and no account.</p>
+
+    <h2>Data we collect</h2>
+    <p><strong>None.</strong> Specifically:</p>
+    <ul>
+      <li><strong>No uploads.</strong> Your images and screenshots are processed entirely on your
+        device and are never transmitted anywhere.</li>
+      <li><strong>No servers.</strong> The extension makes no network requests with your content.
+        Text detection runs in a bundled local engine (Tesseract, WebAssembly).</li>
+      <li><strong>No account, no sign-in, no identifiers.</strong></li>
+      <li><strong>No analytics, no tracking, no cookies, no advertising.</strong></li>
+      <li><strong>No selling or sharing of data</strong> — because none is collected.</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p><code>clipboardRead</code> — used only so you can paste a screenshot into the editor with
+      Ctrl/⌘+V. Clipboard content is read at the moment you paste, used only to place that image on
+      the canvas, and is never stored or transmitted.</p>
+    <p>The extension requests <strong>no host permissions</strong> and runs <strong>no remote
+      code</strong>.</p>
+
+    <h2>Local storage</h2>
+    <p>The extension may store a small non-personal flag in your browser's local storage (for
+      example, to remember that a “leave a review” prompt was already shown) so it does not repeat.
+      This never leaves your device and contains no personal data.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy ever changes, the updated version will be published at this page with a new
+      date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <a href="mailto:arkadijzdunev@gmail.com">arkadijzdunev@gmail.com</a></p>
+  </div>
+
+  <footer>© 2026 Screenshot Text Editor</footer>
+</div>
+</body>
+</html>
